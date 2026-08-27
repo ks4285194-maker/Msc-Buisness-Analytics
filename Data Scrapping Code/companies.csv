@@ -1,0 +1,478 @@
+company_name,sector,company_url
+Amazon UK,e-commerce,https://uk.trustpilot.com/review/www.amazon.co.uk
+eBay UK,e-commerce,https://uk.trustpilot.com/review/www.ebay.co.uk
+ASOS,e-commerce,https://uk.trustpilot.com/review/www.asos.com
+Etsy,e-commerce,https://uk.trustpilot.com/review/www.etsy.com
+Very,e-commerce,https://uk.trustpilot.com/review/www.very.co.uk
+Argos,e-commerce,https://uk.trustpilot.com/review/www.argos.co.uk
+Currys,e-commerce,https://uk.trustpilot.com/review/www.currys.co.uk
+John Lewis,e-commerce,https://uk.trustpilot.com/review/www.johnlewis.com
+Marks & Spencer,e-commerce,https://uk.trustpilot.com/review/www.marksandspencer.com
+Next,e-commerce,https://uk.trustpilot.com/review/www.next.co.uk
+Boohoo,e-commerce,https://uk.trustpilot.com/review/www.boohoo.com
+PrettyLittleThing,e-commerce,https://uk.trustpilot.com/review/www.prettylittlething.com
+Missguided,e-commerce,https://uk.trustpilot.com/review/www.missguided.co.uk
+Zara,e-commerce,https://uk.trustpilot.com/review/www.zara.com
+H&M,e-commerce,https://uk.trustpilot.com/review/www.hm.com
+Shein,e-commerce,https://uk.trustpilot.com/review/www.shein.com
+Temu,e-commerce,https://uk.trustpilot.com/review/www.temu.com
+Wayfair,e-commerce,https://uk.trustpilot.com/review/www.wayfair.co.uk
+Dunelm,e-commerce,https://uk.trustpilot.com/review/www.dunelm.com
+The Range,e-commerce,https://uk.trustpilot.com/review/www.therange.co.uk
+B&Q,e-commerce,https://uk.trustpilot.com/review/www.diy.com
+Screwfix,e-commerce,https://uk.trustpilot.com/review/www.screwfix.com
+Toolstation,e-commerce,https://uk.trustpilot.com/review/www.toolstation.com
+Wickes,e-commerce,https://uk.trustpilot.com/review/www.wickes.co.uk
+AO.com,e-commerce,https://uk.trustpilot.com/review/ao.com
+Appliances Direct,e-commerce,https://uk.trustpilot.com/review/www.appliancesdirect.co.uk
+Laptops Direct,e-commerce,https://uk.trustpilot.com/review/www.laptopsdirect.co.uk
+Box.co.uk,e-commerce,https://uk.trustpilot.com/review/www.box.co.uk
+Overclockers UK,e-commerce,https://uk.trustpilot.com/review/www.overclockers.co.uk
+Scan Computers,e-commerce,https://uk.trustpilot.com/review/www.scan.co.uk
+Ebuyer,e-commerce,https://uk.trustpilot.com/review/www.ebuyer.com
+Costco UK,e-commerce,https://uk.trustpilot.com/review/www.costco.co.uk
+Wholesale Domestic,e-commerce,https://uk.trustpilot.com/review/www.wholesaledomestic.com
+Moonpig,e-commerce,https://uk.trustpilot.com/review/www.moonpig.com
+Funky Pigeon,e-commerce,https://uk.trustpilot.com/review/www.funkypigeon.com
+Not On The High St,e-commerce,https://uk.trustpilot.com/review/www.notonthehighstreet.com
+Prezzybox,e-commerce,https://uk.trustpilot.com/review/www.prezzybox.com
+Lookfantastic,e-commerce,https://uk.trustpilot.com/review/www.lookfantastic.com
+Boots,e-commerce,https://uk.trustpilot.com/review/www.boots.com
+Superdrug,e-commerce,https://uk.trustpilot.com/review/www.superdrug.com
+Revolut,fintech,https://uk.trustpilot.com/review/www.revolut.com
+Monzo,fintech,https://uk.trustpilot.com/review/monzo.com
+Starling Bank,fintech,https://uk.trustpilot.com/review/www.starlingbank.com
+TransferWise/Wise,fintech,https://uk.trustpilot.com/review/wise.com
+PayPal,fintech,https://uk.trustpilot.com/review/www.paypal.com
+Klarna,fintech,https://uk.trustpilot.com/review/www.klarna.com
+Clearpay,fintech,https://uk.trustpilot.com/review/www.clearpay.co.uk
+Atom Bank,fintech,https://uk.trustpilot.com/review/www.atombank.co.uk
+Tandem Bank,fintech,https://uk.trustpilot.com/review/www.tandem.co.uk
+Pockit,fintech,https://uk.trustpilot.com/review/www.pockit.com
+Cashplus,fintech,https://uk.trustpilot.com/review/www.cashplus.com
+Tide,fintech,https://uk.trustpilot.com/review/www.tide.co
+Coconut,fintech,https://uk.trustpilot.com/review/www.getcoconut.com
+Funding Circle,fintech,https://uk.trustpilot.com/review/www.fundingcircle.com
+iwoca,fintech,https://uk.trustpilot.com/review/www.iwoca.co.uk
+Liberis,fintech,https://uk.trustpilot.com/review/www.liberis.com
+Capify,fintech,https://uk.trustpilot.com/review/www.capify.co.uk
+Zopa,fintech,https://uk.trustpilot.com/review/www.zopa.com
+Ratesetter,fintech,https://uk.trustpilot.com/review/www.ratesetter.com
+Nutmeg,fintech,https://uk.trustpilot.com/review/www.nutmeg.com
+Moneyfarm,fintech,https://uk.trustpilot.com/review/www.moneyfarm.com
+Wealthify,fintech,https://uk.trustpilot.com/review/www.wealthify.com
+Hargreaves Lansdown,fintech,https://uk.trustpilot.com/review/www.hl.co.uk
+AJ Bell,fintech,https://uk.trustpilot.com/review/www.ajbell.co.uk
+Freetrade,fintech,https://uk.trustpilot.com/review/freetrade.io
+Trading 212,fintech,https://uk.trustpilot.com/review/www.trading212.com
+eToro,fintech,https://uk.trustpilot.com/review/www.etoro.com
+Coinbase,fintech,https://uk.trustpilot.com/review/www.coinbase.com
+Binance,fintech,https://uk.trustpilot.com/review/www.binance.com
+Kraken,fintech,https://uk.trustpilot.com/review/www.kraken.com
+Xero,saas,https://uk.trustpilot.com/review/www.xero.com
+QuickBooks,saas,https://uk.trustpilot.com/review/quickbooks.intuit.com
+Sage,saas,https://uk.trustpilot.com/review/www.sage.com
+FreeAgent,saas,https://uk.trustpilot.com/review/www.freeagent.com
+Zoho,saas,https://uk.trustpilot.com/review/www.zoho.com
+HubSpot,saas,https://uk.trustpilot.com/review/www.hubspot.com
+Salesforce,saas,https://uk.trustpilot.com/review/www.salesforce.com
+Monday.com,saas,https://uk.trustpilot.com/review/monday.com
+Asana,saas,https://uk.trustpilot.com/review/asana.com
+Trello,saas,https://uk.trustpilot.com/review/trello.com
+Slack,saas,https://uk.trustpilot.com/review/slack.com
+Notion,saas,https://uk.trustpilot.com/review/www.notion.so
+ClickUp,saas,https://uk.trustpilot.com/review/clickup.com
+Basecamp,saas,https://uk.trustpilot.com/review/basecamp.com
+Pipedrive,saas,https://uk.trustpilot.com/review/www.pipedrive.com
+Freshdesk,saas,https://uk.trustpilot.com/review/freshdesk.com
+Zendesk,saas,https://uk.trustpilot.com/review/www.zendesk.com
+Intercom,saas,https://uk.trustpilot.com/review/www.intercom.com
+Typeform,saas,https://uk.trustpilot.com/review/www.typeform.com
+SurveyMonkey,saas,https://uk.trustpilot.com/review/www.surveymonkey.com
+Mailchimp,saas,https://uk.trustpilot.com/review/mailchimp.com
+ActiveCampaign,saas,https://uk.trustpilot.com/review/www.activecampaign.com
+Klaviyo,saas,https://uk.trustpilot.com/review/www.klaviyo.com
+Shopify,saas,https://uk.trustpilot.com/review/www.shopify.com
+WooCommerce,saas,https://uk.trustpilot.com/review/woocommerce.com
+Squarespace,saas,https://uk.trustpilot.com/review/www.squarespace.com
+Wix,saas,https://uk.trustpilot.com/review/www.wix.com
+Webflow,saas,https://uk.trustpilot.com/review/webflow.com
+Canva,saas,https://uk.trustpilot.com/review/www.canva.com
+Adobe,saas,https://uk.trustpilot.com/review/www.adobe.com
+Dropbox,saas,https://uk.trustpilot.com/review/www.dropbox.com
+Box,saas,https://uk.trustpilot.com/review/www.box.com
+LastPass,saas,https://uk.trustpilot.com/review/www.lastpass.com
+1Password,saas,https://uk.trustpilot.com/review/1password.com
+NordVPN,saas,https://uk.trustpilot.com/review/nordvpn.com
+ExpressVPN,saas,https://uk.trustpilot.com/review/www.expressvpn.com
+Surfshark,saas,https://uk.trustpilot.com/review/surfshark.com
+Booking.com,travel,https://uk.trustpilot.com/review/www.booking.com
+Airbnb,travel,https://uk.trustpilot.com/review/www.airbnb.co.uk
+TripAdvisor,travel,https://uk.trustpilot.com/review/www.tripadvisor.co.uk
+Expedia,travel,https://uk.trustpilot.com/review/www.expedia.co.uk
+Hotels.com,travel,https://uk.trustpilot.com/review/www.hotels.com
+Trivago,travel,https://uk.trustpilot.com/review/www.trivago.co.uk
+Skyscanner,travel,https://uk.trustpilot.com/review/www.skyscanner.net
+Kayak,travel,https://uk.trustpilot.com/review/www.kayak.co.uk
+Lastminute.com,travel,https://uk.trustpilot.com/review/www.lastminute.com
+On the Beach,travel,https://uk.trustpilot.com/review/www.onthebeach.co.uk
+TUI,travel,https://uk.trustpilot.com/review/www.tui.co.uk
+Thomas Cook,travel,https://uk.trustpilot.com/review/www.thomascook.com
+Jet2,travel,https://uk.trustpilot.com/review/www.jet2.com
+easyJet,travel,https://uk.trustpilot.com/review/www.easyjet.com
+Ryanair,travel,https://uk.trustpilot.com/review/www.ryanair.com
+British Airways,travel,https://uk.trustpilot.com/review/www.britishairways.com
+Virgin Atlantic,travel,https://uk.trustpilot.com/review/www.virginatlantic.com
+Eurostar,travel,https://uk.trustpilot.com/review/www.eurostar.com
+National Rail,travel,https://uk.trustpilot.com/review/www.nationalrail.co.uk
+Trainline,travel,https://uk.trustpilot.com/review/www.thetrainline.com
+Superhosts,travel,https://uk.trustpilot.com/review/www.superhog.com
+Holiday Extras,travel,https://uk.trustpilot.com/review/www.holidayextras.co.uk
+Purple Parking,travel,https://uk.trustpilot.com/review/www.purpleparking.com
+Rentalcars.com,travel,https://uk.trustpilot.com/review/www.rentalcars.com
+Enterprise,travel,https://uk.trustpilot.com/review/www.enterprise.co.uk
+Deliveroo,food-delivery,https://uk.trustpilot.com/review/deliveroo.co.uk
+Just Eat,food-delivery,https://uk.trustpilot.com/review/www.just-eat.co.uk
+Uber Eats,food-delivery,https://uk.trustpilot.com/review/www.ubereats.com
+Gousto,food-delivery,https://uk.trustpilot.com/review/www.gousto.co.uk
+HelloFresh,food-delivery,https://uk.trustpilot.com/review/www.hellofresh.co.uk
+Mindful Chef,food-delivery,https://uk.trustpilot.com/review/www.mindfulchef.com
+Oddbox,food-delivery,https://uk.trustpilot.com/review/www.oddbox.co.uk
+Muscle Food,food-delivery,https://uk.trustpilot.com/review/www.musclefood.com
+Graze,food-delivery,https://uk.trustpilot.com/review/www.graze.com
+Abel & Cole,food-delivery,https://uk.trustpilot.com/review/www.abelandcole.co.uk
+Ocado,food-delivery,https://uk.trustpilot.com/review/www.ocado.com
+Sainsbury's,food-delivery,https://uk.trustpilot.com/review/www.sainsburys.co.uk
+Tesco,food-delivery,https://uk.trustpilot.com/review/www.tesco.com
+Morrisons,food-delivery,https://uk.trustpilot.com/review/www.morrisons.com
+Asda,food-delivery,https://uk.trustpilot.com/review/www.asda.com
+Babylon Health,healthtech,https://uk.trustpilot.com/review/www.babylonhealth.com
+Push Doctor,healthtech,https://uk.trustpilot.com/review/www.pushdoctor.co.uk
+Livi,healthtech,https://uk.trustpilot.com/review/www.livi.co.uk
+Medicspot,healthtech,https://uk.trustpilot.com/review/www.medicspot.co.uk
+Doctorlink,healthtech,https://uk.trustpilot.com/review/www.doctorlink.com
+Pharmacy2U,healthtech,https://uk.trustpilot.com/review/www.pharmacy2u.co.uk
+LloydsPharmacy,healthtech,https://uk.trustpilot.com/review/www.lloydspharmacy.com
+Chemist Direct,healthtech,https://uk.trustpilot.com/review/www.chemistdirect.co.uk
+Hims,healthtech,https://uk.trustpilot.com/review/www.hims.com
+Manual,healthtech,https://uk.trustpilot.com/review/www.manual.co
+Numan,healthtech,https://uk.trustpilot.com/review/www.numan.com
+Zava,healthtech,https://uk.trustpilot.com/review/www.zavamed.com
+Superdrug Online Dr,healthtech,https://uk.trustpilot.com/review/onlinedoctor.superdrug.com
+Thriva,healthtech,https://uk.trustpilot.com/review/thriva.co
+Medichecks,healthtech,https://uk.trustpilot.com/review/www.medichecks.com
+MyGene,healthtech,https://uk.trustpilot.com/review/www.mygene.com
+Genetic Health,healthtech,https://uk.trustpilot.com/review/www.genetic-health.co.uk
+Bupa,healthtech,https://uk.trustpilot.com/review/www.bupa.co.uk
+AXA Health,healthtech,https://uk.trustpilot.com/review/www.axahealth.co.uk
+Vitality,healthtech,https://uk.trustpilot.com/review/www.vitality.co.uk
+Calm,healthtech,https://uk.trustpilot.com/review/www.calm.com
+Headspace,healthtech,https://uk.trustpilot.com/review/www.headspace.com
+Noom,healthtech,https://uk.trustpilot.com/review/www.noom.com
+Slimming World,healthtech,https://uk.trustpilot.com/review/www.slimmingworld.co.uk
+WW (Weight Watchers),healthtech,https://uk.trustpilot.com/review/www.weightwatchers.com
+Coursera,edtech,https://uk.trustpilot.com/review/www.coursera.org
+Udemy,edtech,https://uk.trustpilot.com/review/www.udemy.com
+Skillshare,edtech,https://uk.trustpilot.com/review/www.skillshare.com
+LinkedIn Learning,edtech,https://uk.trustpilot.com/review/www.linkedin.com
+FutureLearn,edtech,https://uk.trustpilot.com/review/www.futurelearn.com
+Pluralsight,edtech,https://uk.trustpilot.com/review/www.pluralsight.com
+Duolingo,edtech,https://uk.trustpilot.com/review/www.duolingo.com
+Babbel,edtech,https://uk.trustpilot.com/review/www.babbel.com
+Rosetta Stone,edtech,https://uk.trustpilot.com/review/www.rosettastone.co.uk
+Preply,edtech,https://uk.trustpilot.com/review/preply.com
+iTalki,edtech,https://uk.trustpilot.com/review/www.italki.com
+Codecademy,edtech,https://uk.trustpilot.com/review/www.codecademy.com
+freeCodeCamp,edtech,https://uk.trustpilot.com/review/www.freecodecamp.org
+Makers Academy,edtech,https://uk.trustpilot.com/review/makers.tech
+Le Wagon,edtech,https://uk.trustpilot.com/review/www.lewagon.com
+General Assembly,edtech,https://uk.trustpilot.com/review/generalassemb.ly
+Springboard,edtech,https://uk.trustpilot.com/review/www.springboard.com
+Ironhack,edtech,https://uk.trustpilot.com/review/www.ironhack.com
+Kaplan,edtech,https://uk.trustpilot.com/review/www.kaplan.co.uk
+The Open University,edtech,https://uk.trustpilot.com/review/www.open.ac.uk
+Pearson,edtech,https://uk.trustpilot.com/review/www.pearson.com
+Chegg,edtech,https://uk.trustpilot.com/review/www.chegg.com
+Studocu,edtech,https://uk.trustpilot.com/review/www.studocu.com
+Khan Academy,edtech,https://uk.trustpilot.com/review/www.khanacademy.org
+Brilliant,edtech,https://uk.trustpilot.com/review/brilliant.org
+Hermes/Evri,logistics,https://uk.trustpilot.com/review/www.evri.com
+DPD,logistics,https://uk.trustpilot.com/review/www.dpd.co.uk
+DHL,logistics,https://uk.trustpilot.com/review/www.dhl.com
+FedEx,logistics,https://uk.trustpilot.com/review/www.fedex.com
+UPS,logistics,https://uk.trustpilot.com/review/www.ups.com
+Royal Mail,logistics,https://uk.trustpilot.com/review/www.royalmail.com
+Parcelforce,logistics,https://uk.trustpilot.com/review/www.parcelforce.com
+TNT,logistics,https://uk.trustpilot.com/review/www.tnt.com
+Yodel,logistics,https://uk.trustpilot.com/review/www.yodel.co.uk
+Whistl,logistics,https://uk.trustpilot.com/review/www.whistl.co.uk
+Parcel2Go,logistics,https://uk.trustpilot.com/review/www.parcel2go.com
+ParcelHero,logistics,https://uk.trustpilot.com/review/www.parcelhero.com
+Packlink,logistics,https://uk.trustpilot.com/review/www.packlink.co.uk
+Sendle,logistics,https://uk.trustpilot.com/review/www.sendle.com
+Shippo,logistics,https://uk.trustpilot.com/review/goshippo.com
+Compare the Market,insurance,https://uk.trustpilot.com/review/www.comparethemarket.com
+MoneySuperMarket,insurance,https://uk.trustpilot.com/review/www.moneysupermarket.com
+GoCompare,insurance,https://uk.trustpilot.com/review/www.gocompare.com
+Confused.com,insurance,https://uk.trustpilot.com/review/www.confused.com
+Admiral,insurance,https://uk.trustpilot.com/review/www.admiral.com
+Aviva,insurance,https://uk.trustpilot.com/review/www.aviva.co.uk
+Direct Line,insurance,https://uk.trustpilot.com/review/www.directline.com
+Churchill,insurance,https://uk.trustpilot.com/review/www.churchill.com
+Hastings Direct,insurance,https://uk.trustpilot.com/review/www.hastingsdirect.com
+LV Insurance,insurance,https://uk.trustpilot.com/review/www.lv.com
+Esure,insurance,https://uk.trustpilot.com/review/www.esure.com
+Policy Expert,insurance,https://uk.trustpilot.com/review/www.policyexpert.co.uk
+Cuvva,insurance,https://uk.trustpilot.com/review/www.cuvva.com
+By Miles,insurance,https://uk.trustpilot.com/review/www.bymiles.co.uk
+Lemonade,insurance,https://uk.trustpilot.com/review/www.lemonade.com
+BT,telecoms,https://uk.trustpilot.com/review/www.bt.com
+Sky,telecoms,https://uk.trustpilot.com/review/www.sky.com
+Virgin Media,telecoms,https://uk.trustpilot.com/review/www.virginmedia.com
+Vodafone,telecoms,https://uk.trustpilot.com/review/www.vodafone.co.uk
+EE,telecoms,https://uk.trustpilot.com/review/www.ee.co.uk
+Three,telecoms,https://uk.trustpilot.com/review/www.three.co.uk
+O2,telecoms,https://uk.trustpilot.com/review/www.o2.co.uk
+Plusnet,telecoms,https://uk.trustpilot.com/review/www.plus.net
+TalkTalk,telecoms,https://uk.trustpilot.com/review/www.talktalk.co.uk
+NOW TV,telecoms,https://uk.trustpilot.com/review/www.nowtv.com
+Hyperoptic,telecoms,https://uk.trustpilot.com/review/www.hyperoptic.com
+Zen Internet,telecoms,https://uk.trustpilot.com/review/www.zen.co.uk
+Utility Warehouse,telecoms,https://uk.trustpilot.com/review/www.utilitywarehouse.co.uk
+iD Mobile,telecoms,https://uk.trustpilot.com/review/www.idmobile.co.uk
+Smarty,telecoms,https://uk.trustpilot.com/review/smarty.co.uk
+Octopus Energy,energy,https://uk.trustpilot.com/review/octopus.energy
+Bulb,energy,https://uk.trustpilot.com/review/bulb.co.uk
+Ovo Energy,energy,https://uk.trustpilot.com/review/www.ovoenergy.com
+British Gas,energy,https://uk.trustpilot.com/review/www.britishgas.co.uk
+E.ON,energy,https://uk.trustpilot.com/review/www.eon.co.uk
+EDF Energy,energy,https://uk.trustpilot.com/review/www.edfenergy.com
+Scottish Power,energy,https://uk.trustpilot.com/review/www.scottishpower.co.uk
+Npower,energy,https://uk.trustpilot.com/review/www.npower.com
+SSE,energy,https://uk.trustpilot.com/review/www.sse.co.uk
+Green Energy UK,energy,https://uk.trustpilot.com/review/www.greenenergyuk.com
+Good Energy,energy,https://uk.trustpilot.com/review/www.goodenergy.co.uk
+Ecotricity,energy,https://uk.trustpilot.com/review/www.ecotricity.co.uk
+Shell Energy,energy,https://uk.trustpilot.com/review/www.shellenergy.co.uk
+Utilita,energy,https://uk.trustpilot.com/review/www.utilita.co.uk
+So Energy,energy,https://uk.trustpilot.com/review/www.so.energy
+Rightmove,property,https://uk.trustpilot.com/review/www.rightmove.co.uk
+Zoopla,property,https://uk.trustpilot.com/review/www.zoopla.co.uk
+OnTheMarket,property,https://uk.trustpilot.com/review/www.onthemarket.com
+Purplebricks,property,https://uk.trustpilot.com/review/www.purplebricks.co.uk
+OpenRent,property,https://uk.trustpilot.com/review/www.openrent.co.uk
+Settled,property,https://uk.trustpilot.com/review/www.settled.co.uk
+Emoov,property,https://uk.trustpilot.com/review/www.emoov.co.uk
+Foxtons,property,https://uk.trustpilot.com/review/www.foxtons.co.uk
+Savills,property,https://uk.trustpilot.com/review/www.savills.co.uk
+Knight Frank,property,https://uk.trustpilot.com/review/www.knightfrank.co.uk
+Spareroom,property,https://uk.trustpilot.com/review/www.spareroom.co.uk
+Gumtree,property,https://uk.trustpilot.com/review/www.gumtree.com
+Homesearch,property,https://uk.trustpilot.com/review/homesearch.com
+Strike,property,https://uk.trustpilot.com/review/www.strike.co.uk
+Habito,property,https://uk.trustpilot.com/review/www.habito.com
+Indeed,hr-tech,https://uk.trustpilot.com/review/www.indeed.co.uk
+Reed,hr-tech,https://uk.trustpilot.com/review/www.reed.co.uk
+Totaljobs,hr-tech,https://uk.trustpilot.com/review/www.totaljobs.com
+CV-Library,hr-tech,https://uk.trustpilot.com/review/www.cv-library.co.uk
+Monster,hr-tech,https://uk.trustpilot.com/review/www.monster.co.uk
+Glassdoor,hr-tech,https://uk.trustpilot.com/review/www.glassdoor.co.uk
+Workable,hr-tech,https://uk.trustpilot.com/review/www.workable.com
+Personio,hr-tech,https://uk.trustpilot.com/review/www.personio.com
+BambooHR,hr-tech,https://uk.trustpilot.com/review/www.bamboohr.com
+CharlieHR,hr-tech,https://uk.trustpilot.com/review/www.charliehr.com
+Breathe HR,hr-tech,https://uk.trustpilot.com/review/www.breathehr.com
+Gusto,hr-tech,https://uk.trustpilot.com/review/gusto.com
+Rippling,hr-tech,https://uk.trustpilot.com/review/www.rippling.com
+Remote.com,hr-tech,https://uk.trustpilot.com/review/remote.com
+Deel,hr-tech,https://uk.trustpilot.com/review/www.letsdeel.com
+AWS,cloud,https://uk.trustpilot.com/review/aws.amazon.com
+Google Cloud,cloud,https://uk.trustpilot.com/review/cloud.google.com
+Microsoft Azure,cloud,https://uk.trustpilot.com/review/azure.microsoft.com
+DigitalOcean,cloud,https://uk.trustpilot.com/review/www.digitalocean.com
+Linode/Akamai,cloud,https://uk.trustpilot.com/review/www.linode.com
+Vultr,cloud,https://uk.trustpilot.com/review/www.vultr.com
+Hetzner,cloud,https://uk.trustpilot.com/review/www.hetzner.com
+OVHcloud,cloud,https://uk.trustpilot.com/review/www.ovhcloud.com
+Ionos,cloud,https://uk.trustpilot.com/review/www.ionos.co.uk
+Namecheap,cloud,https://uk.trustpilot.com/review/www.namecheap.com
+GoDaddy,cloud,https://uk.trustpilot.com/review/www.godaddy.com
+Cloudflare,cloud,https://uk.trustpilot.com/review/www.cloudflare.com
+Fastly,cloud,https://uk.trustpilot.com/review/www.fastly.com
+Vercel,cloud,https://uk.trustpilot.com/review/vercel.com
+Netlify,cloud,https://uk.trustpilot.com/review/www.netlify.com
+Norton,cybersecurity,https://uk.trustpilot.com/review/uk.norton.com
+McAfee,cybersecurity,https://uk.trustpilot.com/review/www.mcafee.com
+Kaspersky,cybersecurity,https://uk.trustpilot.com/review/www.kaspersky.co.uk
+Bitdefender,cybersecurity,https://uk.trustpilot.com/review/www.bitdefender.co.uk
+Malwarebytes,cybersecurity,https://uk.trustpilot.com/review/www.malwarebytes.com
+ESET,cybersecurity,https://uk.trustpilot.com/review/www.eset.com
+Avast,cybersecurity,https://uk.trustpilot.com/review/www.avast.com
+AVG,cybersecurity,https://uk.trustpilot.com/review/www.avg.com
+Webroot,cybersecurity,https://uk.trustpilot.com/review/www.webroot.com
+CrowdStrike,cybersecurity,https://uk.trustpilot.com/review/www.crowdstrike.com
+Darktrace,cybersecurity,https://uk.trustpilot.com/review/www.darktrace.com
+Tessian,cybersecurity,https://uk.trustpilot.com/review/www.tessian.com
+SEMrush,martech,https://uk.trustpilot.com/review/www.semrush.com
+Ahrefs,martech,https://uk.trustpilot.com/review/ahrefs.com
+Moz,martech,https://uk.trustpilot.com/review/moz.com
+BrightLocal,martech,https://uk.trustpilot.com/review/www.brightlocal.com
+Hootsuite,martech,https://uk.trustpilot.com/review/www.hootsuite.com
+Buffer,martech,https://uk.trustpilot.com/review/buffer.com
+Sprout Social,martech,https://uk.trustpilot.com/review/sproutsocial.com
+Later,martech,https://uk.trustpilot.com/review/later.com
+Planable,martech,https://uk.trustpilot.com/review/planable.io
+Mention,martech,https://uk.trustpilot.com/review/mention.com
+Brand24,martech,https://uk.trustpilot.com/review/brand24.com
+BuzzSumo,martech,https://uk.trustpilot.com/review/buzzsumo.com
+Hotjar,martech,https://uk.trustpilot.com/review/www.hotjar.com
+Crazy Egg,martech,https://uk.trustpilot.com/review/www.crazyegg.com
+Lucky Orange,martech,https://uk.trustpilot.com/review/www.luckyorange.com
+Rocket Lawyer,legal-tech,https://uk.trustpilot.com/review/www.rocketlawyer.com
+Juro,legal-tech,https://uk.trustpilot.com/review/juro.com
+Lexisnexis,legal-tech,https://uk.trustpilot.com/review/www.lexisnexis.co.uk
+Clio,legal-tech,https://uk.trustpilot.com/review/www.clio.com
+Avvo,legal-tech,https://uk.trustpilot.com/review/www.avvo.com
+Lawhive,legal-tech,https://uk.trustpilot.com/review/lawhive.co.uk
+Farewill,legal-tech,https://uk.trustpilot.com/review/farewill.com
+Kwil,legal-tech,https://uk.trustpilot.com/review/www.kwil.co.uk
+Co-op Legal,legal-tech,https://uk.trustpilot.com/review/www.co-oplegalservices.co.uk
+Uber,mobility,https://uk.trustpilot.com/review/www.uber.com
+Bolt,mobility,https://uk.trustpilot.com/review/bolt.eu
+Free Now,mobility,https://uk.trustpilot.com/review/free-now.com
+Lime,mobility,https://uk.trustpilot.com/review/www.li.me
+Tier,mobility,https://uk.trustpilot.com/review/www.tier.app
+Voi,mobility,https://uk.trustpilot.com/review/www.voiscooters.com
+BlaBla Car,mobility,https://uk.trustpilot.com/review/www.blablacar.co.uk
+ZipCar,mobility,https://uk.trustpilot.com/review/www.zipcar.co.uk
+Enterprise CarShare,mobility,https://uk.trustpilot.com/review/www.enterprisecarshare.co.uk
+Cazoo,mobility,https://uk.trustpilot.com/review/www.cazoo.co.uk
+Cinch,mobility,https://uk.trustpilot.com/review/www.cinch.co.uk
+Motorway,mobility,https://uk.trustpilot.com/review/www.motorway.co.uk
+We Buy Any Car,mobility,https://uk.trustpilot.com/review/www.webuyanycar.com
+Arnold Clark,mobility,https://uk.trustpilot.com/review/www.arnoldclark.com
+Carwow,mobility,https://uk.trustpilot.com/review/www.carwow.co.uk
+Stripe,payments,https://uk.trustpilot.com/review/stripe.com
+Square,payments,https://uk.trustpilot.com/review/squareup.com
+SumUp,payments,https://uk.trustpilot.com/review/sumup.com
+iZettle/Zettle,payments,https://uk.trustpilot.com/review/www.zettle.com
+Worldpay,payments,https://uk.trustpilot.com/review/www.worldpay.com
+Adyen,payments,https://uk.trustpilot.com/review/www.adyen.com
+Checkout.com,payments,https://uk.trustpilot.com/review/www.checkout.com
+GoCardless,payments,https://uk.trustpilot.com/review/gocardless.com
+Opayo,payments,https://uk.trustpilot.com/review/www.opayo.co.uk
+Barclaycard,payments,https://uk.trustpilot.com/review/www.barclaycard.co.uk
+Netflix,media,https://uk.trustpilot.com/review/www.netflix.com
+Spotify,media,https://uk.trustpilot.com/review/www.spotify.com
+Disney+,media,https://uk.trustpilot.com/review/www.disneyplus.com
+Apple TV+,media,https://uk.trustpilot.com/review/tv.apple.com
+Amazon Prime Video,media,https://uk.trustpilot.com/review/www.primevideo.com
+Audible,media,https://uk.trustpilot.com/review/www.audible.co.uk
+Deezer,media,https://uk.trustpilot.com/review/www.deezer.com
+Tidal,media,https://uk.trustpilot.com/review/tidal.com
+Mixcloud,media,https://uk.trustpilot.com/review/www.mixcloud.com
+SoundCloud,media,https://uk.trustpilot.com/review/soundcloud.com
+Twitch,media,https://uk.trustpilot.com/review/www.twitch.tv
+YouTube Premium,media,https://uk.trustpilot.com/review/www.youtube.com
+Kobo,media,https://uk.trustpilot.com/review/www.kobo.com
+Blinkist,media,https://uk.trustpilot.com/review/www.blinkist.com
+Zalando,e-commerce,https://uk.trustpilot.com/review/www.zalando.co.uk
+Farfetch,e-commerce,https://uk.trustpilot.com/review/www.farfetch.com
+Matches Fashion,e-commerce,https://uk.trustpilot.com/review/www.matchesfashion.com
+Net-a-Porter,e-commerce,https://uk.trustpilot.com/review/www.net-a-porter.com
+YOOX,e-commerce,https://uk.trustpilot.com/review/www.yoox.com
+Vinted,e-commerce,https://uk.trustpilot.com/review/www.vinted.co.uk
+Depop,e-commerce,https://uk.trustpilot.com/review/www.depop.com
+Back Market,e-commerce,https://uk.trustpilot.com/review/www.backmarket.co.uk
+Decluttr,e-commerce,https://uk.trustpilot.com/review/www.decluttr.com
+Music Magpie,e-commerce,https://uk.trustpilot.com/review/www.musicmagpie.co.uk
+Vivo,e-commerce,https://uk.trustpilot.com/review/www.vivo.com
+OnePlus,e-commerce,https://uk.trustpilot.com/review/www.oneplus.com
+Samsung UK,e-commerce,https://uk.trustpilot.com/review/www.samsung.com
+Apple Store,e-commerce,https://uk.trustpilot.com/review/www.apple.com
+iSmash,e-commerce,https://uk.trustpilot.com/review/www.ismash.com
+Miro,saas,https://uk.trustpilot.com/review/miro.com
+Figma,saas,https://uk.trustpilot.com/review/www.figma.com
+Airtable,saas,https://uk.trustpilot.com/review/www.airtable.com
+Smartsheet,saas,https://uk.trustpilot.com/review/www.smartsheet.com
+Jira,saas,https://uk.trustpilot.com/review/www.atlassian.com
+GitHub,saas,https://uk.trustpilot.com/review/github.com
+GitLab,saas,https://uk.trustpilot.com/review/about.gitlab.com
+Zapier,saas,https://uk.trustpilot.com/review/zapier.com
+Make (Integromat),saas,https://uk.trustpilot.com/review/www.make.com
+n8n,saas,https://uk.trustpilot.com/review/n8n.io
+Loom,saas,https://uk.trustpilot.com/review/www.loom.com
+Calendly,saas,https://uk.trustpilot.com/review/calendly.com
+Doodle,saas,https://uk.trustpilot.com/review/doodle.com
+Docusign,saas,https://uk.trustpilot.com/review/www.docusign.com
+Checkatrade,property,https://uk.trustpilot.com/review/www.checkatrade.com
+MyBuilder,property,https://uk.trustpilot.com/review/www.mybuilder.com
+Rated People,property,https://uk.trustpilot.com/review/www.ratedpeople.com
+TaskRabbit,property,https://uk.trustpilot.com/review/www.taskrabbit.co.uk
+Fantastic Services,property,https://uk.trustpilot.com/review/www.fantasticservices.com
+Housekeep,property,https://uk.trustpilot.com/review/www.housekeep.com
+Bark.com,property,https://uk.trustpilot.com/review/www.bark.com
+Trustmark,property,https://uk.trustpilot.com/review/www.trustmark.org.uk
+Which? Trusted,property,https://uk.trustpilot.com/review/www.which.co.uk
+Housebuilder NW,property,https://uk.trustpilot.com/review/www.taylorwimpey.co.uk
+Octopus EV,greentech,https://uk.trustpilot.com/review/octopusev.com
+Pod Point,greentech,https://uk.trustpilot.com/review/pod-point.com
+BP Pulse,greentech,https://uk.trustpilot.com/review/www.bppulse.co.uk
+Gridserve,greentech,https://uk.trustpilot.com/review/www.gridserve.com
+Tesla,greentech,https://uk.trustpilot.com/review/www.tesla.com
+Solar Guide,greentech,https://uk.trustpilot.com/review/www.theecoexperts.co.uk
+Ripple Energy,greentech,https://uk.trustpilot.com/review/rippleenergy.com
+Steam,gaming,https://uk.trustpilot.com/review/store.steampowered.com
+Epic Games,gaming,https://uk.trustpilot.com/review/www.epicgames.com
+PlayStation,gaming,https://uk.trustpilot.com/review/www.playstation.com
+Xbox,gaming,https://uk.trustpilot.com/review/www.xbox.com
+Nintendo,gaming,https://uk.trustpilot.com/review/www.nintendo.co.uk
+GOG,gaming,https://uk.trustpilot.com/review/www.gog.com
+Green Man Gaming,gaming,https://uk.trustpilot.com/review/www.greenmangaming.com
+CDKeys,gaming,https://uk.trustpilot.com/review/www.cdkeys.com
+Humble Bundle,gaming,https://uk.trustpilot.com/review/www.humblebundle.com
+Kinguin,gaming,https://uk.trustpilot.com/review/www.kinguin.net
+UNIQLO,fashion,https://uk.trustpilot.com/review/www.uniqlo.com
+& Other Stories,fashion,https://uk.trustpilot.com/review/www.stories.com
+Gymshark,fashion,https://uk.trustpilot.com/review/www.gymshark.com
+Lululemon,fashion,https://uk.trustpilot.com/review/www.lululemon.co.uk
+Sweaty Betty,fashion,https://uk.trustpilot.com/review/www.sweatybetty.com
+Charles Tyrwhitt,fashion,https://uk.trustpilot.com/review/www.ctshirts.com
+Hawes & Curtis,fashion,https://uk.trustpilot.com/review/www.hawesandcurtis.co.uk
+Ted Baker,fashion,https://uk.trustpilot.com/review/www.tedbaker.com
+AllSaints,fashion,https://uk.trustpilot.com/review/www.allsaints.com
+Reiss,fashion,https://uk.trustpilot.com/review/www.reiss.com
+Tableau,data-analytics,https://uk.trustpilot.com/review/www.tableau.com
+Power BI,data-analytics,https://uk.trustpilot.com/review/powerbi.microsoft.com
+Looker,data-analytics,https://uk.trustpilot.com/review/looker.com
+Qlik,data-analytics,https://uk.trustpilot.com/review/www.qlik.com
+Domo,data-analytics,https://uk.trustpilot.com/review/www.domo.com
+Alteryx,data-analytics,https://uk.trustpilot.com/review/www.alteryx.com
+Databricks,data-analytics,https://uk.trustpilot.com/review/www.databricks.com
+Snowflake,data-analytics,https://uk.trustpilot.com/review/www.snowflake.com
+Palantir,data-analytics,https://uk.trustpilot.com/review/www.palantir.com
+Segment,data-analytics,https://uk.trustpilot.com/review/segment.com
+mParticle,data-analytics,https://uk.trustpilot.com/review/www.mparticle.com
+Amplitude,data-analytics,https://uk.trustpilot.com/review/amplitude.com
+Mixpanel,data-analytics,https://uk.trustpilot.com/review/mixpanel.com
+Heap,data-analytics,https://uk.trustpilot.com/review/heap.io
+Pendo,data-analytics,https://uk.trustpilot.com/review/www.pendo.io
+Upwork,freelance,https://uk.trustpilot.com/review/www.upwork.com
+Fiverr,freelance,https://uk.trustpilot.com/review/www.fiverr.com
+Freelancer.com,freelance,https://uk.trustpilot.com/review/www.freelancer.com
+PeoplePerHour,freelance,https://uk.trustpilot.com/review/www.peopleperhour.com
+Toptal,freelance,https://uk.trustpilot.com/review/www.toptal.com
+Contra,freelance,https://uk.trustpilot.com/review/contra.com
+Workana,freelance,https://uk.trustpilot.com/review/www.workana.com
+YunoJuno,freelance,https://uk.trustpilot.com/review/www.yunojuno.com
+Guru,freelance,https://uk.trustpilot.com/review/www.guru.com
+Trustpilot Business,cx-tech,https://uk.trustpilot.com/review/business.trustpilot.com
+Feefo,cx-tech,https://uk.trustpilot.com/review/www.feefo.com
+Reviews.io,cx-tech,https://uk.trustpilot.com/review/www.reviews.io
+Yotpo,cx-tech,https://uk.trustpilot.com/review/www.yotpo.com
+Bazaarvoice,cx-tech,https://uk.trustpilot.com/review/www.bazaarvoice.com
+Okendo,cx-tech,https://uk.trustpilot.com/review/www.okendo.io
+Loox,cx-tech,https://uk.trustpilot.com/review/loox.io
+Stamped.io,cx-tech,https://uk.trustpilot.com/review/stamped.io
+Judge.me,cx-tech,https://uk.trustpilot.com/review/judge.me
+Podium,cx-tech,https://uk.trustpilot.com/review/www.podium.com
